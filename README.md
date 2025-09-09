@@ -12,7 +12,7 @@ A robust and scalable backend API for managing personal or team expenses. This s
 
 🏷️ Categories & Tags for better organization
 
-🌍 Multi-user support (personal & shared expenses)
+🌍 Multi-user support
 
 🗄️ Database Integration with migrations
 
